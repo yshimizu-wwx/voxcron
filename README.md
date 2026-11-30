@@ -1,6 +1,6 @@
 # Voxcron（ヴォクスクロン）
 
-話して、そのまま入力。Windows 用の音声入力ソフトです。 by Wayfinder WorX
+話して、そのまま入力。Windows・Android 用の音声入力ソフトです。 by Wayfinder WorX
 
 - `Win + 無変換`（スペースの左）を押して話すと、文字起こしと清書をして、カーソルの位置に入力します
 - `Win + Shift + 無変換` で、選んだ文を声の指示で書き直します（「丁寧にして」「英語にして」など）
@@ -13,9 +13,16 @@
 
 **無料のベータ版です。** 料金・ライセンスキーはありません。不具合が残っている可能性があります。
 
-## インストール
+## ダウンロード（登録なし）
 
-1. [Voxcron のページ](https://wayfinderworx.com/voxcron?from=github) でメールアドレスを登録すると、インストーラー（`Voxcron-Setup-x.y.z.exe`）のダウンロードが始まります。ダウンロードしたファイルを実行してください
+- [Windows 版（最新）](https://wayfinderworx.com/api/voxcron-download)
+- [Android 版（最新）](https://wayfinderworx.com/api/voxcron-download?os=android)
+
+くわしい使い方は [Voxcron のページ](https://wayfinderworx.com/voxcron?from=github) をご覧ください。Android 版の入れ方は [こちら](https://wayfinderworx.com/voxcron?from=github#android) です。
+
+## インストール（Windows）
+
+1. 上のリンクからインストーラー（`Voxcron-Setup-x.y.z.exe`）をダウンロードして、実行してください
 2. 「WindowsによってPCが保護されました」と出たら「詳細情報」→「実行」を押します（コード署名をしていないため）
 3. 初回は設定画面が開きます。Groq の APIキー（無料）を作って貼り付けてください
 
